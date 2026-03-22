@@ -53,7 +53,7 @@
 
 1. **Clone this repository** to your Claude skills directory:
 ```bash
-git clone https://github.com/YOUR_USERNAME/research-gap-finder.git ~/.claude/skills/research-gap-finder
+git clone https://github.com/LengFeng00/research-gap-finder.git ~/.claude/skills/research-gap-finder
 ```
 
 2. **Verify installation**:
@@ -309,9 +309,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact & Support
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/research-gap-finder/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/research-gap-finder/discussions)
-- **Email**: your-email@example.com
+- **Issues**: [GitHub Issues](https://github.com/LengFeng00/research-gap-finder/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/LengFeng00/research-gap-finder/discussions)
+- **Email**: lengfeng@example.com
 
 ---
 
