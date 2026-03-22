@@ -331,4 +331,4 @@ If you find this skill useful, please consider:
 
 [⬆ Back to Top](#-research-gap-finder--hypothesis-generator)
 
-</div>
+</div># research-gap-finder
